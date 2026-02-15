@@ -75,13 +75,13 @@ export default function GameScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#16213e',
+    backgroundColor: '#0d1b2a',
   },
   loading: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#16213e',
+    backgroundColor: '#0d1b2a',
   },
   loadingText: {
     color: '#e0e0e0',

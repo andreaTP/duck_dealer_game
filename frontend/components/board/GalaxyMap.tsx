@@ -48,9 +48,11 @@ export default function GalaxyMap({ gameState }: GalaxyMapProps) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#0a0a1a',
-    borderRadius: 8,
+    backgroundColor: '#050d1a',
+    borderRadius: 10,
     overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: '#1e3a5f',
   },
   svg: {
     width: '100%',

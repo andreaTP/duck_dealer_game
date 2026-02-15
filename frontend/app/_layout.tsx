@@ -4,14 +4,14 @@ export default function RootLayout() {
   return (
     <Stack
       screenOptions={{
-        headerStyle: { backgroundColor: '#1a1a2e' },
-        headerTintColor: '#e0e0e0',
+        headerStyle: { backgroundColor: '#0d1b2a' },
+        headerTintColor: '#f1c40f',
         headerTitleStyle: { fontWeight: 'bold' },
-        contentStyle: { backgroundColor: '#16213e' },
+        contentStyle: { backgroundColor: '#0d1b2a' },
       }}
     >
-      <Stack.Screen name="index" options={{ title: 'Duck Dealer' }} />
-      <Stack.Screen name="game/[id]" options={{ title: 'Game', headerBackTitle: 'Lobby' }} />
+      <Stack.Screen name="index" options={{ title: 'Duck Dealer', headerShown: false }} />
+      <Stack.Screen name="game/[id]" options={{ title: 'Duck Dealer', headerBackTitle: 'Lobby' }} />
     </Stack>
   );
 }
