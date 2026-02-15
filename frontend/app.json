@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Duck Dealer",
+    "slug": "duck-dealer",
+    "version": "1.0.0",
+    "scheme": "duck-dealer",
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

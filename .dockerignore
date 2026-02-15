@@ -1,0 +1,7 @@
+node_modules
+shared/dist
+backend/dist
+frontend/dist
+frontend/.expo
+.git
+*.pdf
