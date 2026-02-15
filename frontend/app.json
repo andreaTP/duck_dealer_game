@@ -4,6 +4,7 @@
     "slug": "duck-dealer",
     "version": "1.0.0",
     "scheme": "duck-dealer",
+    "icon": "./assets/icon.png",
     "web": {
       "bundler": "metro",
       "output": "single",
